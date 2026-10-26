@@ -1,0 +1,23 @@
+# Markdown Online
+
+> A browser Markdown editor with preview, templates, conversion tools, and export options.
+
+Write and preview Markdown in the browser. The site includes HTML, PDF, and Word export workflows, a Markdown viewer, a table generator, and a cheat sheet. English pages use the root URLs; Spanish and Chinese pages use /es/ and /zh/.
+
+## Main pages
+
+- [Markdown editor](https://markdownonline.app/): Write and preview Markdown.
+- [Templates](https://markdownonline.app/templates/): Start from common document templates.
+- [Markdown to HTML](https://markdownonline.app/markdown-to-html/): Convert Markdown to HTML.
+- [Markdown to PDF](https://markdownonline.app/markdown-to-pdf/): Export a PDF.
+- [Markdown to Word](https://markdownonline.app/markdown-to-word/): Export a Word document.
+- [Markdown viewer](https://markdownonline.app/markdown-viewer/): Preview Markdown content.
+- [Table generator](https://markdownonline.app/markdown-table-generator/): Create Markdown tables.
+- [Cheat sheet](https://markdownonline.app/markdown-cheat-sheet/): Markdown syntax reference.
+- [About](https://markdownonline.app/about/): Site background.
+- [Privacy](https://markdownonline.app/privacy/): Privacy policy.
+- [Terms](https://markdownonline.app/terms/): Usage terms.
+
+## Site index
+
+- [Sitemap](https://markdownonline.app/sitemap.xml): Index of public site URLs.
