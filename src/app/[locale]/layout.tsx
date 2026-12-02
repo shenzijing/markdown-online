@@ -4,6 +4,7 @@ import { notFound } from 'next/navigation';
 import { routing } from '@/i18n/routing';
 import { ThemeProvider } from '@/components/ThemeProvider';
 import { Header } from '@/components/Header';
+import { AdsterraBanner } from '@/components/AdsterraBanner';
 import { Footer } from '@/components/Footer';
 
 export function generateStaticParams() {
@@ -30,6 +31,7 @@ export default async function LocaleLayout({
       <ThemeProvider>
         <Header />
         <main className="flex-1">{children}</main>
+        <AdsterraBanner />
         <Footer />
       </ThemeProvider>
     </NextIntlClientProvider>
